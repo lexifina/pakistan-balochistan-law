@@ -1,0 +1,21 @@
+{
+ "corpus": "pk/balochistan/acts",
+ "path": "pakistan/balochistan/acts",
+ "acts": 258,
+ "future_branch": "future",
+ "publisher": "Law and Parliamentary Affairs Department, Government of Balochistan (Balochistan Code)",
+ "name": "Balochistan",
+ "code": "PK-BA",
+ "language": "en",
+ "coverage": "258 acts, 258 dated versions from 2026-10-30 to 2026-10-30; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2026-10-30",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Law and Parliamentary Affairs Department, Government of Balochistan (Balochistan Code).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
